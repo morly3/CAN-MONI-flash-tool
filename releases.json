@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "stable": {
+    "version": "1.0.1.17",
+    "date": "2026-12-19T15:57:01+09:00",
+    "notes": "1) クルーズコントロールレバーの画面送り機能無効/有効の切替に応じて画面右上に「LOCK」を表示するようにしました。\n2) その他メニューなどの誤記修正",
+    "sha256": {
+      "firmware_merged.bin": "6bf26352bfaf9d038bc3dcd3af955943c3b53ae732e7e984a7131b254d6f35dc",
+      "firmware_ota.bin": "81ff29f4a731ddb1b835a794328c5da9b89115af76858e79934d2d4f6567aa65"
+    },
+    "manifest": "channels/stable/2785c0179897a2ad7b1c538749d3681ebd3d7eb15e9db63dfb40f3eb20d49f44/manifest.json",
+    "merged": "channels/stable/2785c0179897a2ad7b1c538749d3681ebd3d7eb15e9db63dfb40f3eb20d49f44/firmware_merged.bin",
+    "ota": "channels/stable/2785c0179897a2ad7b1c538749d3681ebd3d7eb15e9db63dfb40f3eb20d49f44/firmware_ota.bin"
+  },
+  "beta": null
+}

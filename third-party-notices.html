@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第三者ライセンス | CAN monitor</title>
+  <style>
+    body { max-width: 900px; margin: 0 auto; padding: 24px; font: 16px/1.7 sans-serif; color: #1e293b; }
+    h1, h2 { line-height: 1.3; }
+    li { margin: 0.35rem 0; }
+    a { color: #2563eb; }
+    .note { padding: 12px 16px; background: #f1f5f9; border-left: 4px solid #64748b; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <p><a href="index.html">ガイドに戻る</a> | <a href="flasher.html">書込みページ</a></p>
+  <h1>第三者ライセンス</h1>
+  <p>書込みページおよび配布ファームウェアで使用している第三者ソフトウェアの主なライセンス情報です。ファームウェアの版に対応する再リンク用オブジェクト一式を選んでください。各ZIPに対象版の識別情報、ライセンス全文、再リンク手順を収録しています。</p>
+  <h2>再リンク用オブジェクト</h2>
+  <ul>
+    <li>CANMoni firmware 1.0.1.17:
+      <a href="relink/releases/1.0.1.17/CANMoni-relink-objects.zip">オブジェクト・ライセンス一式 (ZIP)</a>
+      (<a href="relink/releases/1.0.1.17/CANMoni-relink-objects.zip.sha256">SHA-256</a>)</li>
+  </ul>
+  <p>各ファームウェア版のパッケージは版ごとのURLで保存し、後続版の公開時も過去版を残します。</p>
+  <p><a href="relink/THIRD_PARTY_NOTICES.txt">同梱ライセンス通知</a> |
+     <a href="relink/README.md">再リンク手順</a></p>
+  <p>主なライセンス全文・通知:
+    <a href="relink/licenses/Arduino-ESP32-LICENSE.md">LGPL-2.1</a>,
+    <a href="relink/licenses/Apache-2.0.txt">Apache-2.0</a>,
+    <a href="relink/licenses/M5Unified-LICENSE.txt">M5Unified MIT</a>,
+    <a href="relink/licenses/M5GFX-LICENSE.txt">M5GFX MIT</a>,
+    <a href="relink/licenses/LovyanGFX-license.txt">LovyanGFX FreeBSD</a>,
+    <a href="relink/licenses/Pngle-MIT.txt">PNGle MIT</a>,
+    <a href="relink/licenses/QRCode-MIT.txt">QRCode MIT</a>,
+    <a href="relink/licenses/TJpgDec-notice.txt">TJpgDec notice</a>,
+    <a href="relink/licenses/LVGL-LICENCE.txt">LVGL MIT</a>,
+    <a href="relink/licenses/Montserrat-OFL.txt">Montserrat OFL</a>,
+    <a href="relink/licenses/FontAwesome5-LICENSE.txt">Font Awesome OFL</a>,
+    <a href="relink/licenses/Adafruit-GFX-license.txt">Adafruit BSD-2-Clause</a>,
+    <a href="relink/licenses/TooJpeg-zlib.txt">TooJpeg zlib</a>,
+    <a href="relink/licenses/GCC-RUNTIME-EXCEPTION.txt">GCC runtime exception</a>,
+    <a href="relink/licenses/newlib-COPYING.txt">newlib notices</a>,
+    <a href="relink/licenses/miniz-Unlicense.txt">miniz public-domain dedication</a>.
+  </p>
+
+  <h2>書込みページ</h2>
+  <ul>
+    <li><a href="https://github.com/esphome/esp-web-tools">ESP Web Tools 10.5.2</a> - Apache-2.0。読み込むバージョンを固定しています。</li>
+    <li>実行時依存パッケージと各バージョン・ライセンスは、<a href="relink/THIRD_PARTY_NOTICES.txt">同梱通知</a>に記載しています。これらはCDNから配信され、再リンク用ZIPには含めていません。</li>
+  </ul>
+
+  <h2>配布ファームウェア</h2>
+  <ul>
+    <li>Arduino-ESP32 2.0.17 - LGPL-2.1-or-later。対応するソースは<a href="https://github.com/espressif/arduino-esp32/tree/2.0.17">上流タグ</a>から入手できます。再リンク用オブジェクトを上記ZIPで提供します。</li>
+    <li>ESP-IDF v4.4.7 - Apache-2.0および各コンポーネントの個別通知。SDKは<code>v4.4.7-dirty</code>と報告しますが、正確なライブラリビルダーのパッチ版は記録されていません。詳細は<a href="https://github.com/espressif/esp-idf/tree/v4.4.7">上流ソース</a>と<a href="https://github.com/espressif/esp32-arduino-lib-builder/blob/release/v4.4/patches/i2s.diff">I2Sパッチ候補</a>を参照してください。</li>
+    <li>M5Unified 0.2.16、M5GFX 0.2.22、LVGL 9.5.0 - MIT。LovyanGFX部分はFreeBSD Licenseです。</li>
+    <li>ファームウェアに残るフォントデータ: Adafruit GLCD Font0 (2-clause BSD)、MontserratおよびFont Awesome 5 Freeのグリフ (SIL OFL 1.1)。M5GFXのIPA/eFontデータはリンクマップ上で破棄され、配布イメージには含まれません。</li>
+    <li>TooJpeg (Stephan Brumme) - zlib License。その他の組込み部品の著作権表示・ライセンスは同梱通知に記載しています。</li>
+  </ul>
+
+  <p class="note">再リンク用ZIPにはCANMoniのアプリケーションソースは含めず、実際にリンク対象となった56個のアプリケーションオブジェクトを収録しています。LGPL対象ライブラリの変更後にアプリケーションを再リンクできるようにするための配布物です。</p>
+</body>
+</html>
